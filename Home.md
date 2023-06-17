@@ -1,2 +1,2 @@
 Welcome to the pictweet wiki!
-#1
+https://github.com/yuki-b4/pictweet/issues/1
